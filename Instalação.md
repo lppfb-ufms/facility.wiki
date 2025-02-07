@@ -41,3 +41,12 @@ docker compose up -d
 ```
 
 A aplicação estará disponível na porta HTTP padrão (80) do servidor.
+
+# Manutenção
+
+Quando houver atualizações no repositório, faça o pull e reinicie a aplicação:
+
+```bash
+git pull
+docker compose up -d --build
+```
