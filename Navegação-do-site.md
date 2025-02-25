@@ -1,5 +1,3 @@
-# Explorando o site
-
 ## Início
 
 Texto introdutório e uma barra de pesquisa para fazer buscas no banco de dados.
